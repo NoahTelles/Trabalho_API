@@ -1,0 +1,36 @@
+{
+    "cidade": "Veranópolis",
+    "hoje": {
+        "dia": "Sexta",
+        "temperatura": "20°C",
+        "clima": "Chuva leve",
+        "umidade": "82%",
+        "icone": "chuva.png"
+    },
+    "previsao": [
+    {
+        "dia": "Sábado",
+        "temperatura": "22ºC",
+        "clima": "Céu limpo",
+        "icone": "sol.png"
+    },
+    {
+        "dia": "Domingo",
+        "temperatura": "25ºC",
+        "clima": "Parcialmente nublado",
+        "icone": "nublado.png"
+    },
+    { 
+        "dia": "Segunda",
+        "temperatura": "19ºC",
+        "clima": "Nublado",
+        "icone": "nublado.png"
+    },
+    {
+        "dia": "Terça",
+        "temperatura": "17ºC",
+        "clima": "Chuva moderada",
+        "icone": "chuva.png"
+    }
+    ]
+}
